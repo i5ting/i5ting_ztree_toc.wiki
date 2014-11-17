@@ -15,4 +15,5 @@ tocmd_conf -f README.md
 - 视频http://haoqicat.com/shiren1118/nodejs/3
 
 如果您要是熟悉nodejs，可以参考
-https://github.com/i5ting/node-debug-tutorial
+
+- https://github.com/i5ting/node-debug-tutorial
